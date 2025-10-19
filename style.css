@@ -1,0 +1,207 @@
+/* 🌟 Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* 🌟 Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #ffffffee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #c5a044; /* Gold Accent */
+}
+
+/* 🌟 Hero Section */
+.hero {
+  display: flex;
+  height: 100vh;
+  padding: 0 60px;
+}
+
+.hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #555;
+}
+
+.hero-img {
+  flex: 1;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+.btn,
+.btn-outline {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn {
+  background: #c5a044;
+  color: #fff;
+}
+
+.btn-outline {
+  border: 2px solid #c5a044;
+  color: #c5a044;
+}
+
+.btn:hover,
+.btn-outline:hover {
+  opacity: 0.8;
+}
+
+/* 🌟 Sections */
+section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+/* 🌟 Services */
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.service-card {
+  padding: 25px;
+  border: 1px solid #eee;
+  background: #fafafa;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.service-card:hover {
+  background: #c5a044;
+  color: #fff;
+}
+
+/* 🌟 Portfolio */
+.portfolio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 18px;
+}
+
+.portfolio-container img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* 🌟 Contact Form */
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+form input,
+form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+form button {
+  background: #c5a044;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+}
+
+/* 🌟 Footer */
+footer {
+  background: #111;
+  color: #fff;
+  padding: 25px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* 🌟 Responsive */
+@media(max-width: 850px) {
+  .hero {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    padding: 40px;
+  }
+  .hero-img {
+    height: 320px;
+  }
+  .hero-img img {
+    height: 100%;
+  }
+  .navbar {
+    padding: 18px 25px;
+  }
+}
